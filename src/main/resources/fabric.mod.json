@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mr_fast_smelt",
+  "version": "1.0.8+1.20.1-unofficial.1",
+  "name": "Fast Smelt (UNOFFICIAL)",
+  "authors": [
+    "moonbrooke (original)",
+    "JustHari01 (backport)"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "fastsmelt.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.20.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=17"
+  },
+  "icon": "icon.png",
+  "contact": {
+    "sources": "https://github.com/JustHari01/Fast-Smelt-1.20.1-Fabric-Backport"
+  }
+}
